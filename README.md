@@ -1,5 +1,4 @@
-# Offline Reinforcement Learning with Convex-Hull-Neighborhood Smooth Doubly Generalization.
-
+# Convex-Hull-Neighborhood Smooth Dual Generalization: Controlling Local Correction Propagation in Offline RL
 Implementation of the CSDG algorithm.
 
 ## Environment
@@ -12,8 +11,6 @@ For safety reasons during the review period, we provide pseudocode and code comm
 ```
 python eval_offline.py --env halfcheetah-medium-v2 --model actor_halfcheetah_medium.pth
 python eval_offline.py --env hopper-medium-v2 --model actor_hopper_medium.pth
-
-
 ```
 ## Usage
 
