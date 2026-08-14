@@ -1,6 +1,6 @@
 # CSDG
 <p align="center">
-  <a href="[https://arxiv.org/abs/2608.02508](https://arxiv.org/abs/2608.03108)">
+  <a href="https://arxiv.org/abs/2608.03108">
     <img src="https://img.shields.io/badge/ARXIV-PAPER-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white&labelColor=555555" alt="arXiv Paper">
   </a>
 </p>
