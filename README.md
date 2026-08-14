@@ -1,3 +1,10 @@
+# CSDG
+<p align="center">
+  <a href="[https://arxiv.org/abs/2608.02508](https://arxiv.org/abs/2608.03108)">
+    <img src="https://img.shields.io/badge/ARXIV-PAPER-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white&labelColor=555555" alt="arXiv Paper">
+  </a>
+</p>
+
 # Convex-Hull-Neighborhood Smooth Dual Generalization: Controlling Local Correction Propagation in Offline RL
 Implementation of the CSDG algorithm.
 
@@ -35,3 +42,15 @@ You can view saved runs using TensorBoard.
 ```
 tensorboard --logdir <run_dir>
 ```
+## Citation
+
+If you use RoMeRL in your research, please cite:
+
+```bibtex
+@article{yang2026convex,
+  title={Convex-Hull-Neighborhood Smooth Dual Generalization: Controlling Local Correction Propagation in Offline RL},
+  author={Yang, Yi and Chen, Zhennan and Lv, Mingfeng and Li, Hanlei and Ruan, Zhengsen and Yang, Lvqing},
+  journal={arXiv preprint arXiv:2608.03108},
+  year={2026}
+}
+}
